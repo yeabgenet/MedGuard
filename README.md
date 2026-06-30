@@ -67,9 +67,9 @@ UiPath bots can:
 - **NextAuth.js** - Authentication (OAuth + credentials)
 
 ### AI & Automation
-- **Google Gemini AI** - Medication scanning and interaction checking
+- **UiPath** - Medication scanning and interaction checking
 - **UiPath** - RPA workflow integration
-- **Nodemailer** - Email notifications
+- **UiPath** - Email notifications
 
 ### Development Tools
 - **ESLint** - Code linting
