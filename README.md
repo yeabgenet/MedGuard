@@ -2,7 +2,7 @@
 
 An intelligent medication adherence and caregiver coordination platform, seamlessly integrated with **UiPath workflow automation** to streamline healthcare operations and improve patient outcomes.
 
-## 🏥 Overview
+## Overview
 
 MedGuard AI is a comprehensive healthcare management system that combines artificial intelligence with robotic process automation (RPA) to ensure medication compliance, facilitate caregiver coordination, and predict health risks before they become critical.
 
@@ -15,7 +15,7 @@ MedGuard AI is a comprehensive healthcare management system that combines artifi
 - **Drug Interaction Checker** - Instant AI-powered warnings about dangerous medication combinations
 - **Emergency SOS & Refills** - One-tap alerts with GPS and automated inventory tracking
 
-## 🤖 UiPath Workflow Integration
+## UiPath Workflow Integration
 
 MedGuard AI is designed to work seamlessly with UiPath RPA workflows, enabling healthcare organizations to automate critical processes:
 
@@ -48,7 +48,7 @@ UiPath bots can:
 3. **Compliance Reporting**: Generate weekly/monthly adherence reports for insurance providers and regulatory bodies
 4. **Emergency Response**: Integrate with hospital emergency systems to provide medication history during critical care
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Next.js 16** - React framework with App Router
@@ -75,7 +75,7 @@ UiPath bots can:
 - **ESLint** - Code linting
 - **tsx** - TypeScript execution
 
-## 📊 Database Models
+## Database Models
 
 ### User
 - Roles: Patient, Family Member, Caregiver, Healthcare Provider, Administrator
@@ -113,7 +113,7 @@ UiPath bots can:
 - Patient wellness monitoring
 - Caregiver check-in scheduling
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -231,7 +231,7 @@ MedGuard/
 └── README.md
 ```
 
-## 🔐 Security Features
+##  Security Features
 
 - Password hashing with bcryptjs
 - JWT-based authentication via NextAuth
@@ -240,7 +240,7 @@ MedGuard/
 - Secure environment variable handling
 - CORS configuration for UiPath integration
 
-## 📈 Analytics & Reporting
+## Analytics & Reporting
 
 The platform provides comprehensive analytics:
 - Daily/weekly/monthly adherence rates
@@ -251,7 +251,7 @@ The platform provides comprehensive analytics:
 
 All analytics can be exported via API for UiPath workflows to generate custom reports.
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please follow these guidelines:
 1. Fork the repository
@@ -259,18 +259,18 @@ Contributions are welcome! Please follow these guidelines:
 3. Make your changes
 4. Submit a pull request
 
-## 📄 License
+##  License
 
 This project is proprietary software. All rights reserved.
 
-## 🆘 Support
+##  Support
 
 For technical support or UiPath integration assistance:
 - Email: support@medguard.ai
 - Documentation: [Internal Wiki]
 - UiPath Integration Guide: [Separate Document]
 
-## 🗺️ Roadmap
+##  Roadmap
 
 - [ ] Mobile app (iOS/Android)
 - [ ] Advanced predictive ML models
@@ -281,7 +281,7 @@ For technical support or UiPath integration assistance:
 - [ ] Telehealth integration
 - [ ] Expanded UiPath workflow library
 
-## 🌟 Acknowledgments
+##  Acknowledgments
 
 - Built with [Next.js](https://nextjs.org)
 - UI components from [shadcn/ui](https://ui.shadcn.com)
